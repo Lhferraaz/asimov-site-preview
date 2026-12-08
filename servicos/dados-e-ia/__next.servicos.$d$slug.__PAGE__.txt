@@ -1,0 +1,39 @@
+2:"$Sreact.fragment"
+3:"/asimov-site-preview/_next/static/chunks/3iwx1agdm1xom.js"
+4:"/asimov-site-preview/_next/static/chunks/2htehfsj7rqed.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:"/asimov-site-preview/_next/static/chunks/1yr6xmlhn-q0h.js"
+e:I[95696,["$3","$4","$d"],"PageHeader"]
+f:I[73195,["$3","$4","$d"],"Reveal"]
+10:I[61401,["$3","$4","$d"],"ProcessPin"]
+11:I[22016,["$3","$4","$d"],""]
+18:"ViewportBoundary"
+19:I[97367,["$3","$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$Le",null,{"trail":"Serviços / Dados e IA","title":"Você tem números, mas não sabe o que eles dizem.","intro":"Transformamos os números do seu negócio em respostas claras para você decidir melhor."}],["$","section",null,{"className":"ZXevnG_section ZXevnG_white","children":["$","div",null,{"className":"ZXevnG_inner","children":[["$","div",null,{"className":"qNmqbG_head","data-tone":"light","children":[["$","$Lf",null,{"children":["$","h2",null,{"className":"qNmqbG_title","children":"O que você recebe"}]}],["$","$Lf",null,{"className":"qNmqbG_side","delay":120,"children":[["$","p",null,{"className":"qNmqbG_lead","children":"Dados e IA, explicado sem termos técnicos."}],"$undefined"]}]]}],["$","ul",null,{"className":"u5uCBG_statements","children":[["$","li","Painéis simples que mostram como a empresa está indo.",{"children":[["$","span",null,{"className":"u5uCBG_mark","aria-hidden":"true"}],["$","$Lf",null,{"delay":0,"children":"Painéis simples que mostram como a empresa está indo."}]]}],["$","li","Seus números de planilhas e cadernos reunidos em um só lugar.",{"children":[["$","span",null,{"className":"u5uCBG_mark","aria-hidden":"true"}],["$","$Lf",null,{"delay":70,"children":"Seus números de planilhas e cadernos reunidos em um só lugar."}]]}],["$","li","Respostas em linguagem comum, sem tabelas difíceis.",{"children":[["$","span",null,{"className":"u5uCBG_mark","aria-hidden":"true"}],["$","$Lf",null,{"delay":140,"children":"Respostas em linguagem comum, sem tabelas difíceis."}]]}],["$","li","Ajuda para usar inteligência artificial no seu dia a dia.",{"children":[["$","span",null,{"className":"u5uCBG_mark","aria-hidden":"true"}],["$","$Lf",null,{"delay":210,"children":"Ajuda para usar inteligência artificial no seu dia a dia."}]]}]]}]]}]}],["$","section",null,{"className":"ZXevnG_section ZXevnG_navy","data-grain":true,"data-dots":true,"children":["$","div",null,{"className":"ZXevnG_inner","children":[["$","div",null,{"className":"qNmqbG_head","data-tone":"dark","children":[["$","$Lf",null,{"children":["$","h2",null,{"className":"qNmqbG_title","children":"Serve para você se…"}]}],null]}],["$","ul",null,{"className":"u5uCBG_who","children":[["$","li","Quem guarda vendas e gastos em planilhas e não sabe o que fazer com elas.",{"children":"Quem guarda vendas e gastos em planilhas e não sabe o que fazer com elas."}],["$","li","Quem quer saber o que vende mais, o que vende menos e por quê.",{"children":"Quem quer saber o que vende mais, o que vende menos e por quê."}],["$","li","Quem quer usar inteligência artificial, mas não sabe se serve para o seu negócio.",{"children":"Quem quer usar inteligência artificial, mas não sabe se serve para o seu negócio."}]]}]]}]}],["$","section",null,{"className":"ZXevnG_section ZXevnG_white","children":["$","div",null,{"className":"ZXevnG_inner","children":[["$","div",null,{"className":"qNmqbG_head","data-tone":"light","children":[["$","$Lf",null,{"children":["$","h2",null,{"className":"qNmqbG_title","children":"Um projeto nosso"}]}],null]}],["$","div",null,{"role":"img","aria-label":"Espaço reservado: Case de Dados e IA","className":"qNG98q_box","data-kind":"image","data-tone":"light","style":{"aspectRatio":"21 / 8"},"children":[["$","span",null,{"className":"qNG98q_tag","aria-hidden":"true","children":"Espaço reservado"}],["$","span",null,{"className":"qNG98q_label","aria-hidden":"true","children":"Case de Dados e IA"}]]}]]}]}],["$","$L10",null,{}],["$","section",null,{"className":"ZXevnG_section ZXevnG_white","style":{"paddingBlock":"clamp(56px, 6vw, 96px)"},"children":["$","div",null,{"className":"ZXevnG_inner","children":[["$","div",null,{"className":"qNmqbG_head","data-tone":"light","children":[["$","$Lf",null,{"children":["$","h2",null,{"className":"qNmqbG_title","children":"Outros serviços"}]}],null]}],["$","div",null,{"className":"u5uCBG_grid3","children":[["$","$L11","sites",{"href":"/servicos/sites","className":"ZXevnG_link","style":{"borderBottom":0,"fontSize":"var(--t-h3)","fontWeight":700,"letterSpacing":"-0.02em"},"children":["Sites e landing pages"," →"]}],["$","$L11","aplicativos",{"href":"/servicos/aplicativos","className":"ZXevnG_link","style":{"borderBottom":0,"fontSize":"var(--t-h3)","fontWeight":700,"letterSpacing":"-0.02em"},"children":["Aplicativos"," →"]}],"$L12","$L13"]}]]}]}],"$L14"],["$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"dados-e-ia","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"servicos","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dados e IA · Asimov Jr."}],["$","meta","1",{"name":"description","content":"Entenda os números da sua empresa e use inteligência artificial para decidir melhor. Comece com um diagnóstico gratuito."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/asimov-site-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1d","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"a":"$@1f","u":"$@20","b":"9k-BuGxpAta6iYYsK1_F-"}
+21:I[17064,["$3","$4","$d"],"CtaBand"]
+22:I[97367,["$3","$4"],"OutletBoundary"]
+12:["$","$L11","web-e-desktop",{"href":"/servicos/web-e-desktop","className":"ZXevnG_link","style":{"borderBottom":0,"fontSize":"var(--t-h3)","fontWeight":700,"letterSpacing":"-0.02em"},"children":["Plataformas web e desktop"," →"]}]
+13:["$","$L11","design",{"href":"/servicos/design","className":"ZXevnG_link","style":{"borderBottom":0,"fontSize":"var(--t-h3)","fontWeight":700,"letterSpacing":"-0.02em"},"children":["Design UI/UX"," →"]}]
+14:["$","$L21",null,{}]
+15:["$","script","script-0",{"src":"/asimov-site-preview/_next/static/chunks/1yr6xmlhn-q0h.js","async":true}]
+16:["$","$L22",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+20:true
+9:300
+23:null
+9:C
+1f:0
+b:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+17:"$undefined"

@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/asimov-site-preview/_next/static/chunks/3iwx1agdm1xom.js"
+4:"/asimov-site-preview/_next/static/chunks/2htehfsj7rqed.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/asimov-site-preview/_next/static/chunks/22_uuqmigka1k.js"
+c:I[95696,["$3","$4","$b"],"PageHeader"]
+d:I[73195,["$3","$4","$b"],"Reveal"]
+e:I[17064,["$3","$4","$b"],"CtaBand"]
+f:I[97367,["$3","$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:I[27201,["$3","$4"],"IconMark"]
+:HL["/asimov-site-preview/img/time.webp","image"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$Lc",null,{"trail":"Sobre","title":"Estudantes fazendo projetos de verdade","intro":"Somos a empresa júnior de tecnologia da UNIFEI, em Itajubá, desde 2018."}],["$","section",null,{"className":"ZXevnG_section ZXevnG_white","children":["$","div",null,{"className":"ZXevnG_inner u5uCBG_split","children":[["$","h2",null,{"style":{"fontSize":"var(--t-h2)","fontWeight":700,"lineHeight":1.02,"letterSpacing":"-0.03em","textWrap":"balance"},"children":"O que é uma empresa júnior?"}],["$","div",null,{"className":"u5uCBG_prose","children":[["$","p",null,{"children":"É uma empresa formada e gerida por estudantes de graduação de uma universidade. Ela não tem fins lucrativos e faz projetos reais para empresas."}],["$","p",null,{"children":"Por isso o preço é menor que o de uma agência. E o trabalho não fica solto: ele passa pela revisão de quem já fez projetos dentro da própria empresa."}]]}]]}]}],["$","figure",null,{"className":"u5uCBG_bleed","children":[["$","$Ld",null,{"mode":"portal","children":["$","img",null,{"src":"/asimov-site-preview/img/time.webp","alt":"O time da Asimov Jr. reunido, segurando a bandeira com o símbolo da empresa"}]}],["$","figcaption",null,{"className":"u5uCBG_caption","children":[["$","span",null,{"children":"O time da Asimov Jr."}],["$","span",null,{"children":"UNIFEI · Itajubá, MG"}]]}]]}],["$","section",null,{"className":"ZXevnG_section ZXevnG_blue","children":["$","div",null,{"className":"ZXevnG_inner","children":[["$","div",null,{"style":{"color":"var(--ink)"},"children":["$","div",null,{"className":"qNmqbG_head","data-tone":"light","children":[["$","$Ld",null,{"children":["$","h2",null,{"className":"qNmqbG_title","children":"Por que dá para confiar"}]}],["$","$Ld",null,{"className":"qNmqbG_side","delay":120,"children":[["$","p",null,{"className":"qNmqbG_lead","children":["$","span",null,{"style":{"color":"var(--ink)"},"children":"Fatos, não promessa."}]}],"$undefined"]}]]}]}],["$","ul",null,{"className":"u5uCBG_factsBig","children":[["$","li","A maior empresa júnior de TI de Minas Gerais",{"children":"A maior empresa júnior de TI de Minas Gerais"}],["$","li","Melhor Case de Impacto no ENEJ 2026 e no JEWC, a conferência mundial de empresas juniores",{"children":"Melhor Case de Impacto no ENEJ 2026 e no JEWC, a conferência mundial de empresas juniores"}],["$","li","Arboriza AI, projeto da Asimov, para celular e computador, entre os 10 projetos de impacto da COP30",{"children":"Arboriza AI, projeto da Asimov, para celular e computador, entre os 10 projetos de impacto da COP30"}],["$","li","Na UNIFEI desde 2018",{"children":"Na UNIFEI desde 2018"}],["$","li","Preço de empresa júnior",{"children":"Preço de empresa júnior"}]]}]]}]}],["$","$Le",null,{}]],[["$","script","script-0",{"src":"/asimov-site-preview/_next/static/chunks/22_uuqmigka1k.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+1:[["children",{"s":"sobre","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sobre · Asimov Jr."}],["$","meta","1",{"name":"description","content":"A Asimov Jr. é a empresa júnior de tecnologia da UNIFEI, em Itajubá, desde 2018."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/asimov-site-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L17","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"a":"$@19","u":"$@1a","b":"9k-BuGxpAta6iYYsK1_F-"}
+11:null
+1a:true
+9:300
+9:C
+19:0
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"
